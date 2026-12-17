@@ -1,0 +1,79 @@
+.ag1{
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(7, 116, 36, 0.698);
+    transition: border-bottom 0.5s ease;
+    animation: animacio_neve 2s infinite;
+    position: relative;
+    top: 100px;
+    left: 940px;
+}
+.ag2{
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(7, 116, 36, 0.698);
+    transition: border-bottom 0.5s ease;
+    animation: animacio_neve 2s infinite;
+    position: absolute;
+    top: 135px;
+    left: 940px;
+}
+.ag3{
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(7, 116, 36, 0.698);
+    transition: border-bottom 0.5s ease;
+    animation: animacio_neve 2s infinite;
+    position: relative;
+    top: 110px;
+    left: 940px;
+}
+.ag:hover{
+    border-bottom: 60px solid rgba(5, 50, 17, 0.698);
+}
+.torzs{
+    background-color: rgb(103, 45, 11);
+    width: 20px;
+    height: 25px;
+    position: relative;
+    left: 1000px;
+    top: 110px;
+    transform: translateX(-50%);
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, rgb(117, 48, 6) 0%,rgb(70, 31, 2) 75%);
+}
+.karacsonyfa{
+    position: relative;
+    width: 120px;
+}
+@keyframes animacio_neve{
+    0% {
+        border-bottom: 60px solid rgba(7, 116, 36, 0.698);
+    }
+    50% {
+        border-bottom: 60px solid rgba(5, 50, 17, 0.698);
+    }
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, rgba(10, 163, 51, 0.698) 0%,rgba(3, 37, 12, 0.698) 65%);
+}
+.felirat{
+    color: white;
+    position: absolute;
+    left: 890px;
+    top: 50px;
+    font-size: 0.8cm;
+}
